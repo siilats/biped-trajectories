@@ -1,0 +1,8 @@
+{
+  "name": "biped-trajectories",
+  "account_id": "c79952ac51203692aeb4823d5907a182",
+  "compatibility_date": "2026-12-19",
+  "workers_dev": false,
+  "assets": {"directory": "./docs"},
+  "routes": [{"pattern": "biped.bytelogics.com", "custom_domain": true}]
+}

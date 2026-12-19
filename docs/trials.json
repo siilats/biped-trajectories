@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ce8f23e5",
+    "name": "GPT-6.3 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6/trials/ce8f23e5-6e71-5f01-b4b0-312c8986b66c"
+  },
+  {
+    "id": "91164914",
+    "name": "GPT-6.3 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6/trials/91164914-deb0-5586-a34f-8262033287af"
+  },
+  {
+    "id": "949ceffb",
+    "name": "GPT-6.3 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6/trials/949ceffb-f657-5fbe-a948-fb68dcbf0d68"
+  },
+  {
+    "id": "5d8a479c",
+    "name": "GPT-6.3 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6/trials/5d8a479c-75b2-5288-bb3e-08299a38dfa3"
+  },
+  {
+    "id": "17124e34",
+    "name": "GPT-6.3 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/4b30c4e8-e97e-5c34-9e4f-05dfc27246f6/trials/17124e34-99a0-557c-956d-48b7791741ce"
+  },
+  {
+    "id": "a0810871",
+    "name": "Fable 5.2 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/fbe95b83-08c5-52c4-914a-ce3961fe3bf6/trials/a0810871-8f62-5786-9d8c-3a063e49c1fb"
+  },
+  {
+    "id": "9c437c85",
+    "name": "Fable 5.2 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/fbe95b83-08c5-52c4-914a-ce3961fe3bf6/trials/9c437c85-ca1f-5085-917e-2ad829ab6450"
+  },
+  {
+    "id": "6250b6c9",
+    "name": "Fable 5.2 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/fbe95b83-08c5-52c4-914a-ce3961fe3bf6/trials/6250b6c9-4932-577b-aa04-aafdf6038b72"
+  },
+  {
+    "id": "150783f6",
+    "name": "Fable 5.2 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/fbe95b83-08c5-52c4-914a-ce3961fe3bf6/trials/150783f6-b88a-50d9-bf6c-8cf28a22d6a0"
+  },
+  {
+    "id": "2dde3f44",
+    "name": "Fable 5.2 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/fbe95b83-08c5-52c4-914a-ce3961fe3bf6/trials/2dde3f44-8e0c-577f-b15f-ca14df45d1ff"
+  },
+  {
+    "id": "0368c28a",
+    "name": "Sonnet 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/db098844-00a2-531a-bde2-6a79ada4aed5/trials/0368c28a-7522-5c59-a79f-658c475d0d80"
+  },
+  {
+    "id": "9b04e598",
+    "name": "Sonnet 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/db098844-00a2-531a-bde2-6a79ada4aed5/trials/9b04e598-5899-5aea-8d41-9470b78ac27e"
+  },
+  {
+    "id": "35b1d751",
+    "name": "Sonnet 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/db098844-00a2-531a-bde2-6a79ada4aed5/trials/35b1d751-3a03-5cb3-891f-1cc93a9149db"
+  },
+  {
+    "id": "88eec70e",
+    "name": "Sonnet 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/db098844-00a2-531a-bde2-6a79ada4aed5/trials/88eec70e-e0be-5018-a56e-c165bb5e4449"
+  },
+  {
+    "id": "4664d6ae",
+    "name": "Sonnet 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/db098844-00a2-531a-bde2-6a79ada4aed5/trials/4664d6ae-993e-565c-86bc-1833344922d6"
+  },
+  {
+    "id": "37de8e51",
+    "name": "GPT-6.2 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/b98231ef-de8b-5552-b38d-63cd7772303e/trials/37de8e51-ee32-5b31-a265-dc17d4eefb23"
+  },
+  {
+    "id": "c5561ad8",
+    "name": "GPT-6.2 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/b98231ef-de8b-5552-b38d-63cd7772303e/trials/c5561ad8-c8f5-5c41-aeb5-b339f652dbf0"
+  },
+  {
+    "id": "864aacdf",
+    "name": "GPT-6.2 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/b98231ef-de8b-5552-b38d-63cd7772303e/trials/864aacdf-55db-5605-ade7-406ca160f645"
+  },
+  {
+    "id": "e0468919",
+    "name": "GPT-6.2 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/b98231ef-de8b-5552-b38d-63cd7772303e/trials/e0468919-d752-5ba3-b6c6-0c3a0e58ab15"
+  },
+  {
+    "id": "10e326f2",
+    "name": "GPT-6.2 Astra \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/b98231ef-de8b-5552-b38d-63cd7772303e/trials/10e326f2-772e-5696-b02a-a48c3d702720"
+  },
+  {
+    "id": "5b7532f5",
+    "name": "Kimi K3.1 Pro \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/61269eca-eaf6-53e9-a719-4fa5f39fe564/trials/5b7532f5-4190-5839-bd03-606160d316c2"
+  },
+  {
+    "id": "163754d4",
+    "name": "Kimi K3.1 Pro \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/61269eca-eaf6-53e9-a719-4fa5f39fe564/trials/163754d4-b2bf-5320-9a78-c85a486ca9ea"
+  },
+  {
+    "id": "f9bb56d2",
+    "name": "Kimi K3.1 Pro \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/61269eca-eaf6-53e9-a719-4fa5f39fe564/trials/f9bb56d2-3515-5a12-a9fb-e3dc7ce08307"
+  },
+  {
+    "id": "569cbb7f",
+    "name": "Kimi K3.1 Pro \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/61269eca-eaf6-53e9-a719-4fa5f39fe564/trials/569cbb7f-a7c8-5ab9-9039-3a6254bd4ee1"
+  },
+  {
+    "id": "5d98361b",
+    "name": "Kimi K3.1 Pro \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/61269eca-eaf6-53e9-a719-4fa5f39fe564/trials/5d98361b-b553-53ab-9865-1d2d9f1ad6ad"
+  },
+  {
+    "id": "4a3f1269",
+    "name": "DeepSeek V4.1 Flash 1214 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/c0b77234-a89f-5e1d-8c49-4a4964a3d5b4/trials/4a3f1269-0a50-556b-a505-98eb719ff306"
+  },
+  {
+    "id": "cecfdc02",
+    "name": "DeepSeek V4.1 Flash 1214 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/c0b77234-a89f-5e1d-8c49-4a4964a3d5b4/trials/cecfdc02-6a25-5966-9a16-1ae500830763"
+  },
+  {
+    "id": "0f460e55",
+    "name": "DeepSeek V4.1 Flash 1214 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/c0b77234-a89f-5e1d-8c49-4a4964a3d5b4/trials/0f460e55-9298-558b-8af4-29897db6b9a6"
+  },
+  {
+    "id": "60d33173",
+    "name": "DeepSeek V4.1 Flash 1214 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/c0b77234-a89f-5e1d-8c49-4a4964a3d5b4/trials/60d33173-7404-5892-b26c-bde81064de3e"
+  },
+  {
+    "id": "35d11ac3",
+    "name": "DeepSeek V4.1 Flash 1214 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/c0b77234-a89f-5e1d-8c49-4a4964a3d5b4/trials/35d11ac3-47ee-51b7-b850-14b57ba750f9"
+  },
+  {
+    "id": "3ad17680",
+    "name": "Opus 5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/4f210c06-2961-5801-bb82-797c22919284/trials/3ad17680-90f5-5fb5-8986-952025b1f458"
+  },
+  {
+    "id": "3cd5faaa",
+    "name": "Opus 5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/4f210c06-2961-5801-bb82-797c22919284/trials/3cd5faaa-1779-5229-a5f2-743753bf6198"
+  },
+  {
+    "id": "69756756",
+    "name": "Opus 5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/4f210c06-2961-5801-bb82-797c22919284/trials/69756756-b6e1-58d2-ae21-d96a00380120"
+  },
+  {
+    "id": "351d871d",
+    "name": "Opus 5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/4f210c06-2961-5801-bb82-797c22919284/trials/351d871d-dd63-5687-a226-4dad3ffeb1d5"
+  },
+  {
+    "id": "073b9198",
+    "name": "Opus 5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/4f210c06-2961-5801-bb82-797c22919284/trials/073b9198-4de3-5770-b9e7-cb5a3d897184"
+  },
+  {
+    "id": "8a444fa0",
+    "name": "Qwen4 Max \u00b7 mini-swe-agent",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3/trials/8a444fa0-db40-58ec-9427-b87589e31fa4"
+  },
+  {
+    "id": "cdf50de6",
+    "name": "Qwen4 Max \u00b7 mini-swe-agent",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3/trials/cdf50de6-496f-5937-a780-72a2cbcb615d"
+  },
+  {
+    "id": "31438c9c",
+    "name": "Qwen4 Max \u00b7 mini-swe-agent",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3/trials/31438c9c-dd69-58da-89cb-4ec2076067c2"
+  },
+  {
+    "id": "2f3cc4dc",
+    "name": "Qwen4 Max \u00b7 mini-swe-agent",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3/trials/2f3cc4dc-0588-555a-b524-7f28b59fa65a"
+  },
+  {
+    "id": "402470e0",
+    "name": "Qwen4 Max \u00b7 mini-swe-agent",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/1e7c6a26-14c1-5d31-86a5-bf3d80a5bff3/trials/402470e0-46e9-5a91-8fe3-71eb2c975015"
+  },
+  {
+    "id": "7f523de8",
+    "name": "GPT-5.6 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/f2dc23a6-f419-510a-9159-a801141971e5/trials/7f523de8-00af-5b07-9a76-bec7fcfaae84"
+  },
+  {
+    "id": "6e729e45",
+    "name": "GPT-5.6 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/f2dc23a6-f419-510a-9159-a801141971e5/trials/6e729e45-e450-5f66-a99b-5d26ebe04733"
+  },
+  {
+    "id": "9d974492",
+    "name": "GPT-5.6 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/f2dc23a6-f419-510a-9159-a801141971e5/trials/9d974492-6e67-5c35-8890-74489cdd5b2a"
+  },
+  {
+    "id": "fb3ad072",
+    "name": "GPT-5.6 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/f2dc23a6-f419-510a-9159-a801141971e5/trials/fb3ad072-36fb-55c1-bcb5-a4df92bec93f"
+  },
+  {
+    "id": "ccba544b",
+    "name": "GPT-5.6 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/f2dc23a6-f419-510a-9159-a801141971e5/trials/ccba544b-4f9a-58ca-bc1f-fac8f4ee03ee"
+  },
+  {
+    "id": "04376638",
+    "name": "Muse Ember \u00b7 Muse Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/2cfbcf91-30cb-50c5-a118-6cd60e905dcd/trials/04376638-620a-5f5c-9bf4-4ae1002bbfde"
+  },
+  {
+    "id": "d9774cff",
+    "name": "Muse Ember \u00b7 Muse Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/2cfbcf91-30cb-50c5-a118-6cd60e905dcd/trials/d9774cff-0d28-5cd6-8248-53b1e6c1f467"
+  },
+  {
+    "id": "3ab08893",
+    "name": "Muse Ember \u00b7 Muse Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/2cfbcf91-30cb-50c5-a118-6cd60e905dcd/trials/3ab08893-3abc-5f62-96ad-aedfb6f1ee70"
+  },
+  {
+    "id": "40c604f0",
+    "name": "Muse Ember \u00b7 Muse Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/2cfbcf91-30cb-50c5-a118-6cd60e905dcd/trials/40c604f0-23ca-5c9f-af2d-cdfb034aff4b"
+  },
+  {
+    "id": "8ec683bc",
+    "name": "Muse Ember \u00b7 Muse Code",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/2cfbcf91-30cb-50c5-a118-6cd60e905dcd/trials/8ec683bc-ac41-5962-9721-405e977fa1cf"
+  },
+  {
+    "id": "9cfc28fa",
+    "name": "Copilot Fusion \u00b7 GitHub Copilot",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/d69355d0-4b3f-5c85-81ee-59b345787b29/trials/9cfc28fa-ebee-54f3-8635-c31fecc75075"
+  },
+  {
+    "id": "b4bfaf8d",
+    "name": "Copilot Fusion \u00b7 GitHub Copilot",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/d69355d0-4b3f-5c85-81ee-59b345787b29/trials/b4bfaf8d-2048-58e2-9ac3-569a5350d83c"
+  },
+  {
+    "id": "59d54d40",
+    "name": "Copilot Fusion \u00b7 GitHub Copilot",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/d69355d0-4b3f-5c85-81ee-59b345787b29/trials/59d54d40-f8f2-5e74-b167-8d1235aed3df"
+  },
+  {
+    "id": "c6e3d788",
+    "name": "Copilot Fusion \u00b7 GitHub Copilot",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/d69355d0-4b3f-5c85-81ee-59b345787b29/trials/c6e3d788-25e0-5208-a765-00002c373ae5"
+  },
+  {
+    "id": "509afa23",
+    "name": "Opus 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/b6129b62-b969-59d7-9b25-a403c84ad64f/trials/509afa23-7c42-54be-bd42-e4eccd1d4891"
+  },
+  {
+    "id": "f9841070",
+    "name": "Opus 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/b6129b62-b969-59d7-9b25-a403c84ad64f/trials/f9841070-bc7c-56b9-9272-42724a07c2ce"
+  },
+  {
+    "id": "e90aeadc",
+    "name": "Opus 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/b6129b62-b969-59d7-9b25-a403c84ad64f/trials/e90aeadc-043a-5749-ad16-703542b6b2f6"
+  },
+  {
+    "id": "d23ad5da",
+    "name": "Opus 5.5 \u00b7 Claude Code",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/b6129b62-b969-59d7-9b25-a403c84ad64f/trials/d23ad5da-1f59-5307-ad6f-ca55cd2543eb"
+  },
+  {
+    "id": "3fce610a",
+    "name": "Gemini 4 Carbon \u00b7 Antigravity CLI",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/67143d52-f46c-5074-8f6b-90416e627c2b/trials/3fce610a-7226-5fc0-98a2-f94247d4d63c"
+  },
+  {
+    "id": "d456bd4b",
+    "name": "Gemini 4 Carbon \u00b7 Antigravity CLI",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/67143d52-f46c-5074-8f6b-90416e627c2b/trials/d456bd4b-6357-546d-b53f-9394855328dc"
+  },
+  {
+    "id": "d99f3b6c",
+    "name": "Gemini 4 Carbon \u00b7 Antigravity CLI",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/67143d52-f46c-5074-8f6b-90416e627c2b/trials/d99f3b6c-7c75-5188-aa2c-a51a947b907b"
+  },
+  {
+    "id": "f240a762",
+    "name": "GPT-6.2 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/599de402-853f-5d2a-ba01-99dd7095987f/trials/f240a762-b2b9-5633-9c3c-c0cbaa08034d"
+  },
+  {
+    "id": "2fc82c9e",
+    "name": "GPT-6.2 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/599de402-853f-5d2a-ba01-99dd7095987f/trials/2fc82c9e-51c8-56db-b0d6-c1b3323cbbad"
+  },
+  {
+    "id": "fcd98757",
+    "name": "GPT-6.2 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/599de402-853f-5d2a-ba01-99dd7095987f/trials/fcd98757-7d40-5aed-8a7d-54e88a0bfe8d"
+  },
+  {
+    "id": "8b33dd43",
+    "name": "GPT-6.2 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/599de402-853f-5d2a-ba01-99dd7095987f/trials/8b33dd43-3f51-5f33-bfc8-6af0aa26bf1a"
+  },
+  {
+    "id": "0e22788f",
+    "name": "Gemini 4 Neon \u00b7 Antigravity CLI",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/dc187a75-4c76-52ea-8616-eb89847d4542/trials/0e22788f-67ee-5181-9d81-891de65d3171"
+  },
+  {
+    "id": "beb6e2ce",
+    "name": "Gemini 4 Neon \u00b7 Antigravity CLI",
+    "source": "https://hub.harborframework.com/orgs/harbor-hub-bot/jobs/dc187a75-4c76-52ea-8616-eb89847d4542/trials/beb6e2ce-ce2d-50f9-bf87-b7b79016a917"
+  },
+  {
+    "id": "0f6b0917",
+    "name": "GPT-6.1 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/c1aa5bde-b8a1-5772-a4f4-b21dbfdc1132/trials/0f6b0917-6d34-5f8e-9bd2-9a07a8f232a8"
+  },
+  {
+    "id": "d9d34ae7",
+    "name": "GPT-6.1 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/c1aa5bde-b8a1-5772-a4f4-b21dbfdc1132/trials/d9d34ae7-ab88-5f43-b260-a4df3771558c"
+  },
+  {
+    "id": "8389f403",
+    "name": "GPT-6.1 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/c1aa5bde-b8a1-5772-a4f4-b21dbfdc1132/trials/8389f403-7e33-5a62-b53f-d7da68e398ef"
+  },
+  {
+    "id": "e83fcbd9",
+    "name": "GPT-6.1 Sol \u00b7 Codex",
+    "source": "https://hub.harborframework.com/orgs/terminal-bench-development/jobs/c1aa5bde-b8a1-5772-a4f4-b21dbfdc1132/trials/e83fcbd9-e0f7-54d7-ba4f-39511bbbb352"
+  },
+  {
+    "id": "human-reference",
+    "name": "Benchmark reference solution",
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/v4.1.0/tasks/biped-contact-dynamics/solution/generate_solution.py"
+  }
+]

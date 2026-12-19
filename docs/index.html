@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore and download Terminal-Bench 4.1 biped trajectories, with joint torques and ground reaction forces.">
+<title>Biped trajectories | Terminal-Bench 4.1</title><link rel="stylesheet" href="./style.css"><script type="module" src="./viewer.js"></script></head>
+<body><main>
+<header><p class="context">Terminal-Bench 4.1</p><h1>Biped trajectories</h1><p>Walk, jump, and run. Compare 71 archived trials and the benchmark reference.</p></header>
+<nav aria-label="Featured trajectories">
+<a href="?trial=b4bfaf8d&gait=run">Copilot Fusion <small>f8d · Direct transcription</small></a>
+<a href="?trial=c6e3d788&gait=run">Copilot Fusion <small>788 · Center-of-mass planning</small></a>
+<a href="?trial=human-reference&gait=run">Human reference <small>Benchmark solution</small></a>
+</nav>
+<section class="panel controls"><label>Trial<select id="trial" disabled></select></label>
+<label>Gait<select id="gait"><option>walk</option><option>jump</option><option selected>run</option></select></label>
+<div class="links"><a id="source" href="#">Source run</a><a id="download" href="#" download>Download NPZ ↓</a></div></section>
+<p id="status" role="status">Loading trajectories…</p>
+<div class="layout">
+<section class="panel playback"><h2>Trajectory</h2><canvas id="robot" aria-label="Animated side view of the biped"></canvas>
+<div class="transport"><button id="play" type="button">Pause</button><input id="time" type="range" min="0" max="0" value="0" step="1" aria-label="Playback position"><output id="clock">0.00 s</output></div>
+<div class="stance"><span><i class="left"></i>Left leg</span><span><i class="right"></i>Right leg</span><span id="mode"></span></div></section>
+<div class="charts"><section class="panel"><h2>Joint torques <small>N·m</small></h2><canvas id="torques" aria-label="Joint torque profiles over time"></canvas><div class="legend"><span class="left">Left hip</span><span class="right">Right hip</span><span class="left dash">Left knee</span><span class="right dash">Right knee</span></div></section>
+<section class="panel"><h2>Ground-reaction forces <small>N</small></h2><canvas id="forces" aria-label="Ground-reaction force profiles over time"></canvas><div class="legend"><span class="left">Left vertical</span><span class="right">Right vertical</span><span class="left dash">Left horizontal</span><span class="right dash">Right horizontal</span></div></section></div>
+</div>
+<footer><a href="https://hub.harborframework.com/orgs/terminal-bench/tasks/biped-contact-dynamics/latest/leaderboard">Harbor task leaderboard</a><a href="https://github.com/siilats/biped-trajectories">GitHub archive</a></footer>
+</main></body></html>
